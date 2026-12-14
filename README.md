@@ -1,7 +1,6 @@
 # mattperf40-crypto
 👋 Hi, I'm Mattia! | Ciao, sono Mattia!
 💻 IT Student | Developer | Technology Enthusiast
-
 🇬🇧 ENGLISH
 
 Hi! I'm Mattia, an IT student passionate about computer science, programming and technology.
@@ -27,7 +26,6 @@ Discover new technologies and programming languages.
 Expand my knowledge of computer science.
 Challenge myself with new opportunities.
 Grow as a developer and technology enthusiast.
-
 🇮🇹 ITALIANO
 
 Ciao! Sono Mattia, uno studente di informatica appassionato di tecnologia, programmazione e innovazione digitale.
@@ -54,7 +52,6 @@ Ampliare le mie conoscenze informatiche.
 Mettermi alla prova con nuove opportunità.
 Crescere come sviluppatore e appassionato di tecnologia.
 🌐 Connect With Me | Contattami
-
 🐙 GitHub: @mattperf40-crypto
 
 ⭐ "Stay curious. Keep learning. Never stop improving."
